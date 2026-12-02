@@ -1,0 +1,114 @@
+{
+  "evidence": [
+    {
+      "id": 1,
+      "title": "Blood stain",
+      "branch": "Forensic biology and serology",
+      "what": "Blood on a floor, wall or object. Its shape can show how it fell, and its content can show whose it is.",
+      "collect": "Photograph it with a scale first. Dry wet stains in the air, then pack in paper. If the stain is on a fixed surface, lift it with a swab.",
+      "lab": "A quick test shows if it is likely blood. Further tests confirm it, find the blood group, and build a DNA profile."
+    },
+    {
+      "id": 2,
+      "title": "Latent fingerprint",
+      "branch": "Fingerprint science",
+      "what": "A print left by sweat and oils on a surface. It is called latent because you cannot see it with the naked eye.",
+      "collect": "Dust with powder on smooth surfaces, fume with superglue vapour on plastic and metal, or treat paper with ninhydrin. Then photograph or lift it.",
+      "lab": "Examiners compare the ridge pattern (loop, whorl or arch) and small ridge details with known prints."
+    },
+    {
+      "id": 3,
+      "title": "Fibre",
+      "branch": "Trace evidence",
+      "what": "A tiny thread from clothing, carpet or a blanket. It moves between people and places by contact.",
+      "collect": "Pick it up with clean forceps or clear tape. Fold it in paper and seal it. Never mix items from different places.",
+      "lab": "Under a microscope, experts check if it is natural or synthetic, its colour and its shape, and compare it with the suspect’s clothes."
+    },
+    {
+      "id": 4,
+      "title": "Pollen and spores",
+      "branch": "Forensic botany",
+      "what": "Pollen grains and spores from plants, including mosses and ferns. They stick to shoes, clothes and vehicles.",
+      "collect": "Take soil and dust from shoes and clothing. Use clean, sealed containers and label the exact spot.",
+      "lab": "A microscope identifies the plant types. The mix of species can link a person or object to one place and one season."
+    },
+    {
+      "id": 5,
+      "title": "Mobile phone",
+      "branch": "Digital forensics",
+      "what": "A phone holds messages, photos, call records and location history that can build a timeline.",
+      "collect": "Keep it away from networks so new data cannot change it (for example, a signal-blocking bag). Do not browse it. Make a forensic copy instead.",
+      "lab": "Specialists study the copy and recover messages and location logs, even some that were deleted."
+    },
+    {
+      "id": 6,
+      "title": "Cartridge case",
+      "branch": "Ballistics",
+      "what": "The metal case left behind after a gun is fired. It carries marks from the weapon.",
+      "collect": "Handle it by the edges with gloves. Do not drop it or clean it. Pack each case separately and label it.",
+      "lab": "Marks from the firing pin and breech are compared under a comparison microscope with test shots from a suspect weapon."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "q": "Who stated that every contact leaves a trace?",
+      "options": [
+        "Edmond Locard",
+        "Gregor Mendel",
+        "Francis Galton",
+        "Alec Jeffreys"
+      ],
+      "answer": 0,
+      "why": "Edmond Locard gave the exchange principle that is the base of trace evidence."
+    },
+    {
+      "id": 2,
+      "q": "Which fingerprint pattern has ridges that circle or spiral around a centre?",
+      "options": [
+        "Arch",
+        "Loop",
+        "Whorl",
+        "Tented arch"
+      ],
+      "answer": 2,
+      "why": "A whorl has circular or spiral ridges. Loops enter and leave on the same side."
+    },
+    {
+      "id": 3,
+      "q": "How should a damp, blood-stained shirt be packed?",
+      "options": [
+        "In a sealed plastic bag",
+        "In a paper bag after air drying",
+        "In a wet cloth",
+        "In a metal tin"
+      ],
+      "answer": 1,
+      "why": "Plastic traps moisture, and bacteria then break down the DNA. Paper lets the item breathe."
+    },
+    {
+      "id": 4,
+      "q": "What does the chain of custody record?",
+      "options": [
+        "The cause of the crime",
+        "The weather at the scene",
+        "Who handled the evidence, and when",
+        "The suspect’s history"
+      ],
+      "answer": 2,
+      "why": "An unbroken record shows the evidence was not changed or swapped."
+    },
+    {
+      "id": 5,
+      "q": "Which branch uses pollen and spores to link a person to a place?",
+      "options": [
+        "Toxicology",
+        "Forensic botany",
+        "Ballistics",
+        "Questioned documents"
+      ],
+      "answer": 1,
+      "why": "Forensic botany (including palynology) identifies plant material to place someone at a location."
+    }
+  ]
+}
